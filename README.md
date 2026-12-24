@@ -92,7 +92,7 @@ AI 能几秒钟给出一个像样的答案。可这个答案适不适合你，�
 把仓库克隆到 AI 助手的 skills 目录，然后开一个新会话：
 
 ```bash
-git clone <仓库地址> ~/.claude/skills/modern-thinking-tools
+git clone https://github.com/ShaneLiu04/modern-thinking-tools.git ~/.claude/skills/modern-thinking-tools
 ```
 
 | 助手 | 目录 |
@@ -133,3 +133,12 @@ Windows PowerShell 把 `~` 换成 `$env:USERPROFILE`。不需要安装依赖；�
 本项目**非官方**，未获上述作者、出版社或平台授权或背书。各部分来源见 [NOTICE](NOTICE.md)，研究出处见[来源表](references/sources.md)，测试方法与局限见[评测](evals/results.md)。
 
 自行编写的内容采用 [CC BY-SA 4.0](LICENSE) 许可，可以自由使用、修改和分享，署名并以相同方式共享即可。
+
+## 联系与维护
+
+本项目在 GitHub 上由 **ShaneLiu04** 维护，仓库地址：<https://github.com/ShaneLiu04/modern-thinking-tools>。
+
+- GitHub：[@ShaneLiu04](https://github.com/ShaneLiu04)
+- 邮箱：[919903369@qq.com](mailto:919903369@qq.com)
+
+欢迎通过 Issue 反馈问题、推荐思维工具或参与共建。
