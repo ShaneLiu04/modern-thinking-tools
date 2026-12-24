@@ -2,6 +2,3 @@ _work/
 .DS_Store
 Thumbs.db
 __pycache__/
-promo/source/out/
-promo/source/smiley/
-promo/source/*.woff2
