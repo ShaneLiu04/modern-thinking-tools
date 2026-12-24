@@ -7,7 +7,7 @@
 - 索引和运行卡里写的“编号 名称”与卡片一致，且每张卡都能从信号表找到
 - “配对”至少指向一张真实存在的卡，引用的编号都存在
 - 来源表引用的卡存在
-- 本地链接有效；没有泄露邮箱、本机路径或令牌
+- 本地链接有效；没有泄露邮箱、本机路径或令牌（README 公开的维护者联系方式除外）
 
 用法：python scripts/validate_skill.py
 """
@@ -34,6 +34,8 @@ LEAKS = {
     "邮箱": re.compile(r"[\w.+-]+@[\w-]+\.[A-Za-z]{2,}"),
     "疑似令牌": re.compile(r"(?<![0-9a-f])[0-9a-f]{32}(?![0-9a-f])"),
 }
+# README 中明确公开的维护者联系邮箱，不算泄露。
+PUBLIC_CONTACTS = {("README.md", "919903369" + "@" + "qq.com")}
 
 
 def short_name(title: str) -> str:
@@ -151,6 +153,8 @@ def check_links_and_leaks(errors: list[str]) -> None:
                     errors.append(f"{rel}：链接失效 {target}")
         for label, rx in LEAKS.items():
             for hit in rx.findall(text):
+                if label == "邮箱" and (rel, hit) in PUBLIC_CONTACTS:
+                    continue
                 errors.append(f"{rel}：{label} {hit}")
 
 
