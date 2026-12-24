@@ -4,7 +4,7 @@ description: Use when the user must make, check or defend a judgment with real t
 metadata:
   display_name: 现代思维工具箱
   inspiration: 最初 100 张卡的选题受万维钢《现代思维工具全书》与得到课程《万维钢·现代思维工具100讲》（万维钢、筱颖）启发；非官方项目
-  version: "3.0.1"
+  version: "3.0.2"
 ---
 
 # 现代思维工具箱
