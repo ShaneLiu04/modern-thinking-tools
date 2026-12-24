@@ -19,6 +19,14 @@ class CalcTest(unittest.TestCase):
             best = max(grid, key=lambda f: calc.growth(p, win, loss, f))
             self.assertAlmostEqual(calc.kelly(p, win, loss), best, places=3)
 
+    def test_kelly_with_risk_free_rate(self):
+        p, win, loss, r = 0.7, 0.3, 0.6, 0.015
+        def g(f):
+            return p * math.log(1 + r + f * (win - r)) + (1 - p) * math.log(1 + r - f * (loss + r))
+        best = max((i / 10000 for i in range(9000)), key=g)
+        self.assertAlmostEqual(calc.kelly(p, win, loss, r), best, places=3)
+        self.assertEqual(calc.kelly(p, 0.01, loss, r), 0)
+
     def test_positive_ev_can_still_shrink(self):
         self.assertGreater(calc.edge(0.7, 0.3, 0.6), 0)
         self.assertLess(calc.growth(0.7, 0.3, 0.6, 0.5), 0)

@@ -23,6 +23,7 @@
 | 4.7 | 间隔自测优于集中自测；间隔不必逐次拉长 | [Latimier 等，2021](https://doi.org/10.1007/s10648-020-09572-8) |
 | 4.11 ⏱ | 直接用 GPT-4：练习 +48%，撤掉后考试 −17%；只给提示的版本无明显下降 | [Bastani 等，2025](https://www.pnas.org/doi/10.1073/pnas.2422633122) |
 | 4.11 ⏱ | 生成式 AI 与学习成绩的平均正效应 | [Ma 等，2025](https://onlinelibrary.wiley.com/doi/10.1111/jcal.70117)；[高等教育元分析，2026](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1758670/full) |
+| README ⏱ | 319 名知识工作者自述：越信任 AI，批判性思考越少；对自己越有把握，思考越多（相关，不是因果） | [Lee 等，2025](https://dl.acm.org/doi/10.1145/3706598.3713778) |
 | 4.12 | 100 项心理学研究重做：36% 显著，效应约减半 | [Open Science Collaboration，2015](https://www.science.org/doi/10.1126/science.aac4716) |
 | 4.13 | 六节课提高辨别能力；课后平均 5.1 分，满分 14 | [Wineburg 等，2022](https://doi.org/10.1037/edu0000740)；分数见[后续论文](https://journals.sagepub.com/doi/full/10.1177/23328584231176451) |
 | 5.6 | 演进轴从左到右，组件向右移动 | [Wardley，2016](https://www.swardleymaps.com/posts/2016-08-10-finding-a-path) |

@@ -30,9 +30,14 @@ def breakeven(win: float, loss: float) -> float:
     return loss / (win + loss)
 
 
-def kelly(p: float, win: float, loss: float) -> float:
-    """令长期对数增长最大的投入比例；没有正期望时为 0。可大于 1（意味着加杠杆）。"""
-    return max(0.0, p / loss - (1 - p) / win)
+def kelly(p: float, win: float, loss: float, rate: float = 0.0) -> float:
+    """令长期对数增长最大的投入比例；不值得投时为 0。可大于 1（意味着加杠杆）。
+
+    rate 是每轮把钱存着能拿到的无风险收益率。
+    """
+    if win <= rate:
+        return 0.0
+    return max(0.0, (1 + rate) * (p / (loss + rate) - (1 - p) / (win - rate)))
 
 
 def growth(p: float, win: float, loss: float, fraction: float) -> float:
@@ -120,6 +125,10 @@ def cmd_bet(a: argparse.Namespace) -> None:
     print(f"凯利上限：总资本的 {f:.1%}；半凯利 {f / 2:.1%}")
     if a.capital:
         print(f"折成金额：上限 {f * a.capital:,.0f}；半凯利 {f / 2 * a.capital:,.0f}")
+    if a.rate:
+        g = kelly(a.p, a.win, a.loss, a.rate)
+        money = f"，约 {g * a.capital:,.0f}；半凯利约 {g / 2 * a.capital:,.0f}" if a.capital else ""
+        print(f"若存着每轮能拿 {a.rate:.1%}：上限降到总资本的 {g:.1%}{money}")
     if a.capital and a.stake:
         share = a.stake / a.capital
         rate = growth(a.p, a.win, a.loss, share)
@@ -191,6 +200,7 @@ def build_parser() -> argparse.ArgumentParser:
     odds(s)
     s.add_argument("--capital", type=_positive)
     s.add_argument("--stake", type=_positive)
+    s.add_argument("--rate", type=_prob, default=0.0, help="同一段时间存着能拿的利率，如 0.015")
     s.set_defaults(func=cmd_bet)
 
     s = sub.add_parser("ruin", help="模拟反复下注的出局概率")
