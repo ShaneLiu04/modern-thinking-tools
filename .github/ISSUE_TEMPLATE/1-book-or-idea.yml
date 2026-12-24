@@ -1,0 +1,43 @@
+name: 推荐书或思想
+description: 哪个想法值得做成工具卡？
+title: "[推荐] "
+labels: ["idea"]
+body:
+  - type: input
+    id: source
+    attributes:
+      label: 书名、作者或研究
+      placeholder: 例如：《书名》，作者
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 是哪个想法？
+      description: 用自己的话说，一次只推荐一个。请不要粘贴原文段落。
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: 它改变过你的什么做法？
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: 你觉得证据有多强？
+      options:
+        - 强：多项实验或学界共识
+        - 中：有研究支持，但看情境
+        - 弱：主要靠案例或经验
+        - 框架：一种看问题的角度
+        - 不确定
+    validations:
+      required: true
+  - type: checkboxes
+    id: help
+    attributes:
+      label: 你愿意
+      options:
+        - label: 参与写这张卡

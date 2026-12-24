@@ -1,0 +1,29 @@
+name: 真实难题
+description: 它答得不好，或没有合适的卡
+title: "[难题] "
+labels: ["real-question"]
+body:
+  - type: markdown
+    attributes:
+      value: 请先去掉姓名、公司、金额等能认出具体人的信息。
+  - type: textarea
+    id: question
+    attributes:
+      label: 你当时怎么问的？
+    validations:
+      required: true
+  - type: textarea
+    id: answer
+    attributes:
+      label: 回答哪里不好？
+      description: 结论错了、太长、不可执行、没抓住重点，都可以说。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你希望得到什么样的回答？
+  - type: input
+    id: model
+    attributes:
+      label: 使用的助手和模型

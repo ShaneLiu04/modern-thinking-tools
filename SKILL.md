@@ -3,9 +3,8 @@ name: modern-thinking-tools
 description: Use when the user must make, check or defend a judgment with real trade-offs — 该不该做、押多少、何时止损、长期合同、预测、数据能否说明有效、“研究表明”、AI 提效与分工、推广新做法、团队争执、指标失真、学了不会用、职业与人生方向 — and needs a decision rather than a concept lesson. Not for simple facts, translation, formatting, or execution with a settled goal.
 metadata:
   display_name: 现代思维工具箱
-  inspiration: 部分工具卡的灵感来自万维钢《现代思维工具全书》与得到课程《万维钢·现代思维工具100讲》（非官方）
-  original_authors: 万维钢、筱颖
-  version: "2.0.0"
+  inspiration: 部分工具卡的灵感来自万维钢《现代思维工具全书》与得到课程《万维钢·现代思维工具100讲》（万维钢、筱颖）；非官方项目
+  version: "2.1.0"
 ---
 
 # 现代思维工具箱
@@ -58,7 +57,7 @@ python scripts/card.py --play 2          # 只取一张场景运行卡
 
 - 论文里的效应放到现实里通常会缩水。写进预算或目标时用保守值，并建议小试。
 - AI 能力、价格、法规这类变得快的事，引用时带上年份；能联网就先查有没有更新。卡里的数字及其来源见 [references/sources.md](references/sources.md)。
-- 凭记忆引用的数字，要说明没有核对。
+- 凭记忆引用的数字、法规和查询渠道，要说明没有核对。
 - 分清用户说的事实、你的推断和价值取舍。价值取舍交还给用户。
 
 ## 4. 回答的样子
