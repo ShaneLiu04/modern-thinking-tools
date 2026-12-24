@@ -6,15 +6,34 @@
 
 **让 AI 陪你把难题想清楚，而不是再给你一篇小作文。**
 
+> 最初 100 张卡的选题，受**万维钢老师《现代思维工具全书》**启发。
+> 之后会持续加入更多高质量的思维工具，也欢迎你一起贡献。
+
 该不该辞职？三年合同签不签？两个骨干吵了一个月，听谁的？这类问题没有标准答案，AI 往往会给你一份面面俱到的清单，读完还是不知道该怎么办。
 
 装上这个开源 skill，AI 会先找到真正影响结论的那一点，再用一段短话告诉你：**怎么选、为什么、下一步做什么、什么情况该改主意。**
 
-里面是 113 张思维工具卡，来自决策科学、经济学、认知科学、复杂系统和当代哲学。每张都标明证据有多强。
+里面现有 113 张思维工具卡，涉及决策科学、经济学、认知科学、复杂系统和当代哲学。每张都标明证据有多强。
 
-[快速开始](#快速开始) · [看效果](#看效果) · [有什么不同](#有什么不同) · [一起建设](#一起建设)
+[从一本书开始](#从一本书开始) · [快速开始](#快速开始) · [看效果](#看效果) · [有什么不同](#有什么不同) · [一起建设](#一起建设)
 
-> **English**: An open-source agent skill with 113 thinking-tool cards for decisions, forecasting, learning, conflict and organizations. Each card is graded by strength of evidence. It helps an AI assistant give short, actionable judgments instead of long lists. Content is in Chinese; translations are welcome.
+> **English**: An open-source agent skill with 113 thinking-tool cards for decisions, forecasting, learning, conflict and organizations. Each card is graded by strength of evidence. It helps an AI assistant give short, actionable judgments instead of long lists. The topics of the first 100 cards were inspired by Wan Weigang's book 《现代思维工具全书》; this is an unofficial project. New tools are added over time, and contributions are welcome. Content is in Chinese.
+
+## 从一本书开始
+
+这个项目的起点，是万维钢老师的《现代思维工具全书》，以及他与筱颖的得到课程《万维钢·现代思维工具100讲》。最初 100 张卡选哪些工具，就是受它们启发。
+
+我们想多走一步：让这些思维工具不只停在书页上，遇到难题时，AI 能直接帮你用起来。
+
+| 部分 | 从哪里来 |
+|---|---|
+| 最初 100 张卡 | 选题受上述书和课程启发；文字由本项目重新撰写，并标注证据强弱 |
+| 新增 13 张卡 | 依据公开研究撰写，例如人机分工、因果识别、行为扩散 |
+| 接下来 | 更多好书、好研究里的方法，以及你的贡献，见[路线图](ROADMAP.md) |
+
+卡片只讲怎么用，书里才有完整的来龙去脉。推荐阅读[正版原书](https://book.douban.com/subject/39110497/)。
+
+本项目**非官方**，未获作者、出版社或平台授权或背书，也不能代替原作。
 
 ## 看效果
 
@@ -112,7 +131,7 @@
 >
 > 技术走得越快，人越需要想清楚往哪走。这个项目想把散落在好书和好研究里的方法，变成每个人随手能用的工具。
 
-113 张只是起点。你可以：
+113 张只是起点。更多高质量的思维工具会陆续加入，过时的结论也会及时更正，每次改动都记在[更新记录](CHANGELOG.md)里。你可以：
 
 - **推荐一本书**：说说哪个想法改变过你的做法。[候选书单](ROADMAP.md)等你补充。
 - **写一张卡**：照着[模板](CONTRIBUTING.md#写一张新卡)来，一张卡只讲一个方法。
@@ -123,15 +142,6 @@
 
 不会写代码也能参与，[提一个 Issue](CONTRIBUTING.md) 就行。觉得有用，点个 Star，让更多人看到。
 
-## 思想来源
-
-这个工具箱站在许多作者和研究者的肩上：
-
-- **最初 100 张卡的选题**，受万维钢《现代思维工具全书》与得到课程《万维钢·现代思维工具100讲》（万维钢、筱颖）启发。
-- **后续新增的卡**，来自公开研究，以及更多书籍带来的思想。已收录的和想收录的都列在[路线图](ROADMAP.md)里。
-
-本项目**非官方**，未获上述作者、出版社或平台的授权或背书，也不能代替原作。卡片只能帮你用上一个方法，读书才能看到它完整的来龙去脉。想系统学习，请购买[正版](https://book.douban.com/subject/39110497/)。
-
 ## 许可
 
-本仓库自行编写的内容采用 [CC BY-SA 4.0](LICENSE)：可以自由使用、修改和分享，署名并以相同方式共享即可。第三方作品的权利归原权利人所有，详见 [NOTICE](NOTICE.md)。
+本仓库自行编写的内容采用 [CC BY-SA 4.0](LICENSE)：可以自由使用、修改和分享，署名并以相同方式共享即可。书籍、课程等第三方作品的权利归原权利人所有，来源与署名详见 [NOTICE](NOTICE.md)。
